@@ -1,0 +1,13 @@
+[project]
+name = "addinator"
+version = "0.1.0"
+
+[build]
+entry = "src"
+native = "src/init.cpp"
+
+[scripts]
+
+[dependencies]
+
+[dev-dependencies]
